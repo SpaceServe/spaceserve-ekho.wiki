@@ -37,19 +37,5 @@ Aside from the `newLine` keyword, all of them are used for styling, in [`style()
 * obfuscated
 * noObfuscation
 
-The negated formats are used for overriding an inherited style. An example use case is below.
-```kt
-ekho {
-    style {
-        green
-        bold
-        underline
-    }
-    "green, bold, and underlined text"()
-    "green, underlined, and not bold text" {  // The green color style is inherited
-        style {                               // along with the bold and underline 
-            noBold                            // formats. To remove just the bold, 
-        }                                     // noBold is used.
-    }
-}
-```
+The negated formats are used for overriding an inherited style. For more information, see 
+[inheritance](https://github.com/SpaceClouds42/Ekho/wiki/Style#inheritance)
