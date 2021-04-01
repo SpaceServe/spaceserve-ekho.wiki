@@ -3,6 +3,8 @@
 
 To get started, I suggest reading [the basics](https://github.com/SpaceClouds42/Ekho/wiki/The-Basics)
 
+If you have any questions about Ekho or the wiki, let me know on the [discussion](https://github.com/SpaceClouds42/Ekho/discussions/1)
+
 Join the [Discord](https://discord.gg/BeHR3hkuGK) for support and feedback
 
 ## What's Ekho?
