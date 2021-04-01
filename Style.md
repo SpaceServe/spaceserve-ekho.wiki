@@ -1,6 +1,38 @@
-[incomplete]
+# Style Structure
+[`style { }`](#the-style-method) has 1 required parameter, the lambda. It changes the style of the root of the ekho that is currently in 
+scope. It has very simple syntax, thanks to [keywords](https://github.com/SpaceClouds42/Ekho/wiki/Keywords). To make the ekho be red and bold, it would be as simple as this:
+```kt
+ekho("some styled text") {
+    style {
+        red
+        bold
+    }
+}
+```
+The style method can also be called inside a component's lambda, and even sub(sub)(sub)(...)components' lambdas.
 
-*Under construction, come back soon* 🔨
+## Inheritance
+Style, by default, is inherited by components. However, when invoking a component, passing in `false` will make it not inherit any styles, 
+and that only affects the *one* component that has false passed in to it. Inherited styles can be overridden, property by property. If the 
+component inherits the color red and the format italics, but only the color is wanted to remain, using the `noItalics` keyword in the 
+component's style will override the root's italic style, without affecting the other inherited styles.
+
+Example of inheriting some, but overriding other styles:
+```kt
+ekho {
+    style {
+        green
+        bold
+        underline
+    }
+    "green, bold, and underlined text"()
+    "green, underlined, and not bold text" {  // The green color style is inherited
+        style {                               // along with the bold and underline 
+            noBold                            // formats. To remove just the bold, 
+        }                                     // noBold is used.
+    }
+}
+```
 
 
 ## The `style` Method
