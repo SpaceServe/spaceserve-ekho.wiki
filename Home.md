@@ -1,6 +1,4 @@
 # Ekho Wiki
-*This is work in progress, and if there is something that you think needs more documentation, let me know*
-
 To get started, I suggest reading [the basics](https://github.com/SpaceClouds42/Ekho/wiki/The-Basics)
 
 If you have any questions about Ekho or the wiki, let me know in the [discussion](https://github.com/SpaceClouds42/Ekho/discussions/1)
