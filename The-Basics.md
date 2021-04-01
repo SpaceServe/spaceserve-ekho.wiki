@@ -54,9 +54,11 @@ ekho("root") {
     }
 }
 // The resulting Text's string representation:
+"""
 rootcomponent1subcomponent1.1
 subcomponent1.2
 component2subcomponent2.1
+"""
 ```
 Because the lambda that is passed into the String invocation is the same type as the lambda passed in to `ekho { .. }`, 
 each component can have its own subcomponents, and them with their subcomponents, in an infinite chain.
