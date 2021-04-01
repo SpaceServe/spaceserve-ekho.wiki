@@ -22,6 +22,8 @@ ekho("root") {
     "component2"()
 }
 ```
+Keep in mind that the root parameter is **optional**, ekho can also be invoked by doing `ekho { "component1"() }` which will make the root an
+empty string.
 
 ## Keywords
 That's right, I added keywords!
