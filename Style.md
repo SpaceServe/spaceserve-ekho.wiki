@@ -13,7 +13,21 @@ The style method can also be called inside a component's lambda, and even sub(su
 
 ## Inheritance
 Style, by default, is inherited by components. However, when invoking a component, passing in `false` will make it not inherit any styles, 
-and that only affects the *one* component that has false passed in to it. Inherited styles can be overridden, property by property. If the 
+and that only affects the *one* component that has false passed in to it. 
+
+Example of cancelling style inheritance:
+```kt
+ekho {
+    style {
+        yellow
+        italics
+    }
+    "yellow, italicized text"()
+    "no style inherited text"(false)
+    "back to original yellow/italics text"()
+}
+```
+Inherited styles can be overridden, property by property. If the 
 component inherits the color red and the format italics, but only the color is wanted to remain, using the `noItalics` keyword in the 
 component's style will override the root's italic style, without affecting the other inherited styles.
 
@@ -33,7 +47,6 @@ ekho {
     }
 }
 ```
-
 
 ## The `style` Method
 *Below is the code for the method found in [Ekho.kt](https://github.com/SpaceClouds42/Ekho/blob/c01e486f0b2586193e914d56074f37efea94502b/src/main/kotlin/us/spaceclouds42/ekho/Ekho.kt#L43)*
