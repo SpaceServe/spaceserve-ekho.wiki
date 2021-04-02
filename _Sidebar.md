@@ -6,4 +6,4 @@
 <br>
 [Keywords](https://github.com/SpaceClouds42/Ekho/wiki/Keywords)
 
-*All pages are documented for version [0.1.1](https://github.com/SpaceClouds42/Ekho/tree/0.1.1)*
+*Wiki targets version [0.1.1](https://github.com/SpaceClouds42/Ekho/tree/0.1.1)*
