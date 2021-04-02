@@ -55,3 +55,18 @@ fun style(method: StyleBuilder.() -> Unit) {
     root.style = StyleBuilder(root.style.let { if (inherit) { it } else { Style.EMPTY } }).apply(method).create()
 }
 ```
+
+## Color
+The style method accepts the color keywords listed in [Keywords](https://github.com/SpaceClouds42/Ekho/wiki/Keywords#colors), as well as 
+custom colors by using the `color { }` method. The lambda parameter of `color { }` must return an Int, and for proper conversion to color, it
+should be in hexadecimal.
+
+Example:
+```
+ekho {
+    style {
+        color { 0x00FF00 }
+    }
+    "Bright green text"()
+}
+```
