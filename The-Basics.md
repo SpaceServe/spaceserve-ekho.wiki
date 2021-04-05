@@ -12,9 +12,10 @@ Example:
 LiteralText("root")
     .append(
         LiteralText("component1")
-            .append(LiteralText("component2")
+            .append(
+                LiteralText("component2")
+            )
     )
-)
 
 // Using Ekho:
 ekho("root") {
