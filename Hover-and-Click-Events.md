@@ -7,8 +7,10 @@ a very simply way.
 `textHover { }` only requires one thing: the hover text. To apply the hover text, simply do the following:
 ```kt
 ekho("hover over me!") {
-    textHover {
-        hoverText = ekho("this text will be in the hover")
+    style {
+        textHover {
+            hoverText = ekho("this text will be in the hover")
+        }
     }
 }
 ```
