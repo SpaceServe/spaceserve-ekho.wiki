@@ -11,9 +11,48 @@ ekho("some styled text") {
 ```
 The style method can also be called inside a component's lambda, and even sub(sub)(sub)(...)components' lambdas.
 
+## Formatting
+Formatting (bold/italics/etc.) can be changed by simply passing in formatting 
+[keywords](https://github.com/SpaceClouds42/Ekho/wiki/Keywords#formatting).
+
+Example:
+```kt
+ekho {
+    "bold text"() {
+        style { bold }
+    }
+    "Minecraft green text" {
+        style { italics }
+    }
+}
+```
+
+## Color
+The style method accepts the color keywords listed in [Keywords](https://github.com/SpaceClouds42/Ekho/wiki/Keywords#colors), as well as 
+custom colors by using the `color { }` method. The lambda parameter of `color { }` must return an Int, and for proper conversion to color, it
+should be in hexadecimal.
+
+Example:
+```kt
+ekho {
+    style {
+        color { 0x00FF00 }
+    }
+    "Bright green text"()
+    "Minecraft green text" {
+        style { green }
+    }
+}
+```
+
+## Events
+Click events and hover events have their own builders that can be used within the [`style { }`](#the-style-method) 
+method. For more information about both of them, check out 
+[Hover/Click Events](https://github.com/SpaceClouds42/Ekho/wiki/Hover-and-Click-Events)
+
 ## Inheritance
-Style, by default, is inherited by components. However, when invoking a component, passing in `false` will make it not inherit any styles, 
-and that only affects the *one* component that has false passed in to it. 
+Style, by default, is inherited by components. However, when invoking a component, passing in `false` will make it not inherit any styles,
+and that only affects the *one* component that has false passed in to it.
 
 Example of cancelling style inheritance:
 ```kt
@@ -27,8 +66,8 @@ ekho {
     "back to original yellow/italics text"()
 }
 ```
-Inherited styles can be overridden, property by property. If the 
-component inherits the color red and the format italics, but only the color is wanted to remain, using the `noItalics` keyword in the 
+Inherited styles can be overridden, property by property. If the
+component inherits the color red and the format italics, but only the color is wanted to remain, using the `noItalics` keyword in the
 component's style will override the root's italic style, without affecting the other inherited styles.
 
 Example of inheriting some, but overriding other styles:
@@ -53,20 +92,5 @@ ekho {
 ```kt
 fun style(method: StyleBuilder.() -> Unit) {
     root.style = StyleBuilder(root.style.let { if (inherit) { it } else { Style.EMPTY } }).apply(method).create()
-}
-```
-
-## Color
-The style method accepts the color keywords listed in [Keywords](https://github.com/SpaceClouds42/Ekho/wiki/Keywords#colors), as well as 
-custom colors by using the `color { }` method. The lambda parameter of `color { }` must return an Int, and for proper conversion to color, it
-should be in hexadecimal.
-
-Example:
-```
-ekho {
-    style {
-        color { 0x00FF00 }
-    }
-    "Bright green text"()
 }
 ```

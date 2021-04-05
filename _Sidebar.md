@@ -3,7 +3,7 @@
 [The Basics](https://github.com/SpaceClouds42/Ekho/wiki/The-Basics)
 <br>
 [Style](https://github.com/SpaceClouds42/Ekho/wiki/Style)
-<br>
-[Keywords](https://github.com/SpaceClouds42/Ekho/wiki/Keywords)
+ - [Keywords](https://github.com/SpaceClouds42/Ekho/wiki/Keywords)
+ - [Hover/Click Events](https://github.com/SpaceClouds42/Ekho/wiki/Hover-and-Click-Events)
 
-*Wiki targets version [0.1.1](https://github.com/SpaceClouds42/Ekho/tree/0.1.1)*
+*Wiki targets version [0.2.0](https://github.com/SpaceClouds42/Ekho/tree/0.1.1)*
