@@ -7,4 +7,4 @@
 > 
 > [Hover/Click Events](https://github.com/SpaceClouds42/Ekho/wiki/Hover-and-Click-Events)
 
-*Wiki targets version [0.2.0](https://github.com/SpaceClouds42/Ekho/tree/0.1.1)*
+*Wiki targets version [0.2.0](https://github.com/SpaceClouds42/Ekho/tree/0.2.0)*
